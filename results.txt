@@ -1,0 +1,51 @@
+Sample / contracts / months / mean gaps in pp, ATM, twice digital, strike
+common 114 21 1.2337 0.6097 -3.166
+  Positive months, omission range, optional block range [['atm', 16, 1.0871, 1.4169, 0.3498, 2.0842], ['twice_digital', 15, 0.5025, 0.7821, -0.213, 1.3811], ['strike', 1, -3.3556, -2.8737, -4.9233, -1.9702]]
+selected 11 11 -1.0756 -1.0059 -7.0084
+  Positive months, omission range, optional block range [['atm', 4, -1.4943, -0.1544], ['twice_digital', 4, -1.5114, -0.2045], ['strike', 0, -7.4387, -6.3629]]
+original 91 21 1.2918 0.6266 -3.3227
+original_selected 10 10 -1.4943 -1.2784 -7.2657
+shared 91 21 1.2762 0.6266 -3.2992
+shared_selected 10 10 -1.4943 -1.2784 -7.2657
+short 91 21 1.4295 0.8635 -3.3176
+short_selected 10 10 -1.1467 -0.7643 -7.2098
+history 62 20 0.8651 0.5649 -3.8336
+trade 62 20 0.9054 0.6053 -3.7932
+cutoff_full 67 20 0.8446 0.6262 -3.589
+  Positive months, omission range, optional block range [['atm', 13, 0.64, 1.1793], ['twice_digital', 13, 0.401, 0.9192], ['strike', 1, -3.9641, -3.2582]]
+cutoff_selected 7 7 -1.6344 -0.6678 -6.4388
+  Positive months, omission range, optional block range [['atm', 3, -2.3091, -0.3273], ['twice_digital', 3, -1.6623, 0.541], ['strike', 0, -7.1637, -5.4004]]
+Window / venue / all / matched / full / narrowest / reversed
+five hyperliquid 15157 9229 2488 1562 1454
+  Cycle-weighted and equal-day shares 0.9308578745198464 0.875791912539053
+five kalshi 15157 9229 2488 34 4
+five polymarket 15157 9229 2488 792 0
+five_top20 hyperliquid 15157 9229 2287 1542 1436
+five_top20 kalshi 15157 9229 2287 34 4
+five_top20 polymarket 15157 9229 2287 612 0
+one hyperliquid 15157 0 0 0 0
+one kalshi 15157 0 0 0 0
+one polymarket 15157 0 0 0 0
+thirty hyperliquid 15157 14568 4397 1875 1665
+thirty kalshi 15157 14568 4397 101 20
+thirty polymarket 15157 14568 4397 2298 0
+three hyperliquid 15157 9223 2485 1561 1453
+three kalshi 15157 9223 2485 33 4
+three polymarket 15157 9223 2485 791 0
+depth.csv (reported summaries)
+venue,spread_pp,best_size,best_ge100,visible_ge10000,outlay,excess
+polymarket,1.0,2162.73,8232,9229,1421.7518,77.768
+kalshi,2.0,1000.0,6328,8962,2059.58625,496.9623
+hyperliquid,0.201,99.0,4586,2544,5619.0674,3616.68666
+sizes.csv (reported summaries)
+quantity,supported,polymarket,kalshi,hyperliquid
+100,9229,0.0,0.0,0.000145
+1000,9229,0.0,0.0,0.970953
+5000,8327,0.584798,0.807631,6.0601229
+10000,2488,0.77768,4.969623,36.1668666
+turnover.csv (reported summaries)
+low,high,prints,median_value,total_ge10000,largest_ge10000,excluding_largest_ge10000
+0.95,1,2039,51.01893,29,21,21
+0.98,1,2006,49.910015,29,21,21
+0.95,0.99,357,261.3996,7,3,5
+0.01,0.05,0,,0,0,0

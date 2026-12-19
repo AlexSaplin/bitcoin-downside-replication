@@ -1,0 +1,9 @@
+{
+  "frozen_at_utc": "2026-10-21T22:43:58.776440+00:00",
+  "prereg_sha256": "0c4f9bf323e2ef5bb17e11255490be8c5b6a83e5cc216e1f3b08dc49ccf1bd72",
+  "design_sha256": "09d86bfa48e8343c8e7081db879fd384c6e4ce013a037afc68a981dd6f0d6cc7",
+  "eligibility_sha256": "310b8729e4e021594cb07a6372c2a089b1ccf4db86d51856a947bd78a99129e1",
+  "rules_audit_sha256": "02f229b21e4628ea7ccc7b9cc881e1869c0316b0ad6d59f7d0840349dd1833f3",
+  "tardis_manifest_sha256": "bb834c9a152745e093c97bfdda6d1149fa676b6bc58a06506319926d808c388a",
+  "outcome_replay_performed": false
+}
