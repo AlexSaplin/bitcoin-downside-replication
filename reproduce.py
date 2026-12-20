@@ -86,5 +86,7 @@ if __name__ == "__main__":
         require(hashlib.sha256((HERE / "PREREG.md").read_bytes()).hexdigest() == meta["prereg_sha256"], "Protocol changed")
         prices()
         rankings()
+        import runpy
+        runpy.run_path(str(HERE / "additional/check.py"))
     except Exception as error:
         raise SystemExit(f"STOP: {error}")

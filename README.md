@@ -39,3 +39,17 @@ Window names one, three, five and thirty denote the maximum seconds between the 
 [Original local protocol](PREREG.md) · [Digest record](PREREG.freeze.json) · [Amendment entries and status](protocol-notes.md)
 
 This public release postdates the historical analysis. The protocol is a local research record. Its digest does not certify external registration, live collection or unchanged analysis code.
+
+## December faculty edition v1.1.0
+
+Run `python3 verify.py` from the extracted directory with Python 3.11 or newer. It checks the hashes, executes the analysis and compares the output with results.txt. It writes verification.log and stops on a mismatch. No network or third-party packages are needed.
+
+The [additional checks](additional/check.py) use five aggregate files.
+
+* **paired.csv** gives monthly means in percentage points. Other contracts exclude the selection in each of 11 months. Fixed holds the 62 jointly observed contracts constant. Fixed_selected retains the seven selected contracts within that sample. The trade_only column replaces the event price using six-decimal trades. Refit uses the strict estimate and original trade precision. Both use the twice-digital benchmark. Age measures seconds before cutoff.
+* **windows.csv** counts selected contracts with prints in the first minute and first 24 hours in the 11 joint months.
+* **breach.csv** counts contracts open at breach and those reaching 10,000 in YES turnover at prices of at least 0.95 within 10, 59 and 60 minutes. The final columns give turnover in the selected contracts with and without the largest qualifying print.
+* **prior.csv** groups the same contracts by the last YES print during the preceding hour. Zero delay is a separate overlapping count.
+* **timestamps.csv** gives daily nested counts for matched cycles, both observed venue lags in [0, 5] seconds, sufficient depth, strictly tightest Hyperliquid spread and the subsequent reversal in excess cost. The final columns count lags above five seconds separately for each venue.
+
+These summaries allow recalculation of reported comparisons. Reconstructing the summaries from individual trades, fitting options and checking individual venue timestamps require the underlying research extracts.

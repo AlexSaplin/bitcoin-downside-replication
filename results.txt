@@ -49,3 +49,16 @@ low,high,prints,median_value,total_ge10000,largest_ge10000,excluding_largest_ge1
 0.98,1,2006,49.910015,29,21,21
 0.95,0.99,357,261.3996,7,3,5
 0.01,0.05,0,,0,0,0
+other [57, 11, 0.81, 0.4, -3.4]
+fixed [62, 20, 0.87, 0.56, -3.83, 0.61, 0.76]
+fixed_selected [7, 7, -1.93, -1.1, -6.55, -1.23, -0.67]
+Age seconds [20, 1346, 3281]
+Refit excluding January 2025 0.54
+Joint months and minute/day print counts [11, 1, 0, 11, 11]
+Open and turnover threshold counts [56, 29, 29]
+Equal-month percentage 66.9
+After June 2026 [18, 0]
+Selected turnover before and after removing largest trade [['2025-11', 43708, 35364], ['2026-03', 11293, 9908]]
+Prior hour and zero delays [30, 22, 4, 7]
+Timing and ranking counts [9229, 6056, 1824, 1040, 970, 3172, 1]
+Strict reversal percentage 93.3
